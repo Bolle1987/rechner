@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<adaptive-icon
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <background android:drawable="@color/bolle_icon_background" />
+    <foreground android:drawable="@drawable/shortcut_settings_foreground" />
+    <monochrome android:drawable="@drawable/shortcut_settings_monochrome" />
+</adaptive-icon>

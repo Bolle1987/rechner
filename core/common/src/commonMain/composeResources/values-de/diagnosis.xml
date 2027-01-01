@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Diagnose speichern</string>
+    <string name="diagnosis_saved">Diagnose gespeichert</string>
+    <string name="diagnosis_error">Die Diagnose konnte nicht gespeichert werden.</string>
+    <string name="about_summary">Version · Feedback</string>
+    <string name="diagnosis_short">Diagnose</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%1$d Absturz</item>
+        <item quantity="other">%1$d Abstürze</item>
+    </plurals>
+</resources>

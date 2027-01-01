@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">Estilo de icono</string>
+    <string name="shortcut_style_transparent">Transparente</string>
+    <string name="shortcut_style_graphite">Grafito</string>
+    <string name="shortcut_maximum_hint">Selecciona hasta %1$d accesos directos.</string>
+    <string name="shortcut_section_symbols">Iconos</string>
+    <string name="shortcut_section_entries">Entradas y orden</string>
+</resources>

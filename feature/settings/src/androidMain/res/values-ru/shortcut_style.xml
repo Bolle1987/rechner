@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">Стиль значков</string>
+    <string name="shortcut_style_transparent">Прозрачный</string>
+    <string name="shortcut_style_graphite">Графитовый</string>
+    <string name="shortcut_maximum_hint">Максимум ярлыков для выбора: %1$d.</string>
+    <string name="shortcut_section_symbols">Значки</string>
+    <string name="shortcut_section_entries">Пункты и порядок</string>
+</resources>

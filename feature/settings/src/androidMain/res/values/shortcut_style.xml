@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">Icon style</string>
+    <string name="shortcut_style_transparent">Transparent</string>
+    <string name="shortcut_style_graphite">Graphite</string>
+    <string name="shortcut_maximum_hint">Select up to %1$d shortcuts.</string>
+    <string name="shortcut_section_symbols">Icons</string>
+    <string name="shortcut_section_entries">Entries &amp; order</string>
+</resources>

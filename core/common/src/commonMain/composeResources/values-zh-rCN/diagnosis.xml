@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">保存诊断信息</string>
+    <string name="diagnosis_saved">诊断信息已保存</string>
+    <string name="diagnosis_error">无法保存诊断信息。</string>
+    <string name="about_summary">版本 · 反馈</string>
+    <string name="diagnosis_short">诊断</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="other">%1$d 次崩溃</item>
+    </plurals>
+</resources>

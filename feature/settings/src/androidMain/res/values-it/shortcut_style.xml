@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">Stile icona</string>
+    <string name="shortcut_style_transparent">Trasparente</string>
+    <string name="shortcut_style_graphite">Grafite</string>
+    <string name="shortcut_maximum_hint">Seleziona fino a %1$d scorciatoie.</string>
+    <string name="shortcut_section_symbols">Icone</string>
+    <string name="shortcut_section_entries">Voci e ordine</string>
+</resources>

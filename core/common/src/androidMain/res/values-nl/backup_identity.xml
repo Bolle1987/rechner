@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="backup_wrong_app">Back-up van een andere app</string>
+    <string name="backup_wrong_app_message">Deze back-up hoort bij een andere app.\n\nBack-up: %1$s\nDeze app: %2$s\n\nToch importeren?</string>
+    <string name="backup_wrong_app_import">Importeren</string>
+    <string name="restore_done">Hersteld</string>
+</resources>

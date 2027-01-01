@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">Pictogramstijl</string>
+    <string name="shortcut_style_transparent">Transparant</string>
+    <string name="shortcut_style_graphite">Grafiet</string>
+    <string name="shortcut_maximum_hint">Selecteer maximaal %1$d snelkoppelingen.</string>
+    <string name="shortcut_section_symbols">Pictogrammen</string>
+    <string name="shortcut_section_entries">Items en volgorde</string>
+</resources>

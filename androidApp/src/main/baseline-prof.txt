@@ -1,0 +1,8 @@
+Ldigital/boll/rechner/MainActivity**;
+HSPLdigital/boll/rechner/MainActivity**->**(**)**
+Ldigital/boll/rechner/feature/calculator/CalculatorScreenKt**;
+HSPLdigital/boll/rechner/feature/calculator/CalculatorScreenKt**->**(**)**
+Ldigital/boll/rechner/feature/calculator/components/CalculatorKeyboardKt**;
+HSPLdigital/boll/rechner/feature/calculator/components/CalculatorKeyboardKt**->**(**)**
+Ldigital/boll/rechner/feature/network/NetworkComponentsKt**;
+HSPLdigital/boll/rechner/feature/network/NetworkComponentsKt**->**(**)**

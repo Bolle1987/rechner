@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">图标样式</string>
+    <string name="shortcut_style_transparent">透明</string>
+    <string name="shortcut_style_graphite">石墨</string>
+    <string name="shortcut_maximum_hint">最多可选择 %1$d 个快捷方式。</string>
+    <string name="shortcut_section_symbols">图标</string>
+    <string name="shortcut_section_entries">条目和顺序</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="launcher_shortcuts_title">Kısayollar</string>
+    <string name="launcher_shortcuts_summary">Uygulama simgesinde</string>
+    <string name="launcher_shortcuts_pin_hint">Raptiye düğmesi, bir aracı uygulama simgesindeki kısayollardan bağımsız olarak ana ekrana ekler.</string>
+    <string name="launcher_shortcuts_hint">Cihaza veya başlatıcıya bağlı olarak daha az kısayol gösterilebilir.</string>
+</resources>

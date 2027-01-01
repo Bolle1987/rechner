@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="share_text_failed">Не удалось поделиться текстом</string>
+    <string name="open_settings_failed">Не удалось открыть настройки</string>
+</resources>

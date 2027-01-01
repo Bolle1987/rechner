@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <color name="bolle_icon_background">#2E2D36</color>
+    <color name="bolle_icon_accent">@android:color/system_accent1_300</color>
+</resources>

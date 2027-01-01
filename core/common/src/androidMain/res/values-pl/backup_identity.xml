@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="backup_wrong_app">Kopia innej aplikacji</string>
+    <string name="backup_wrong_app_message">Ta kopia zapasowa należy do innej aplikacji.\n\nKopia: %1$s\nTa aplikacja: %2$s\n\nZaimportować mimo to?</string>
+    <string name="backup_wrong_app_import">Importuj</string>
+    <string name="restore_done">Przywrócono</string>
+</resources>

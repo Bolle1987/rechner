@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <color name="start_window_light">#F3F3F3</color>
+    <color name="start_window_dark">#121318</color>
+    <color name="start_window_black">#000000</color>
+    <color name="start_window_system_black">@color/start_window_light</color>
+
+    <style name="StartWindow.Light" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/start_window_light</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+
+    <style name="StartWindow.Dark" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/start_window_dark</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+
+    <style name="StartWindow.Black" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/start_window_black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+
+    <style name="StartWindow.SystemBlack" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/start_window_system_black</item>
+        <item name="android:windowSplashScreenAnimatedIcon">@android:color/transparent</item>
+    </style>
+</resources>

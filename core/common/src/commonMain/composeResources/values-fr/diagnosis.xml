@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Enregistrer le diagnostic</string>
+    <string name="diagnosis_saved">Diagnostic enregistré</string>
+    <string name="diagnosis_error">Impossible d'enregistrer le diagnostic.</string>
+    <string name="about_summary">Version · Avis</string>
+    <string name="diagnosis_short">Diagnostic</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%1$d plantage</item>
+        <item quantity="many">%1$d plantages</item>
+        <item quantity="other">%1$d plantages</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="reorder_handle">Verplaatsen</string>
+    <string name="reorder_up">Omhoog verplaatsen</string>
+    <string name="reorder_down">Omlaag verplaatsen</string>
+</resources>

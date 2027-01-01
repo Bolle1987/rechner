@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="launcher_shortcuts_title">Snelkoppelingen</string>
+    <string name="launcher_shortcuts_summary">Bij het app-pictogram</string>
+    <string name="launcher_shortcuts_pin_hint">Met de pin zet je een hulpmiddel op het startscherm, los van de snelkoppelingen bij het app-pictogram.</string>
+    <string name="launcher_shortcuts_hint">Afhankelijk van het apparaat of de launcher kunnen minder snelkoppelingen worden weergegeven.</string>
+</resources>

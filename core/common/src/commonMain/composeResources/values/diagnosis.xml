@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Save diagnosis</string>
+    <string name="diagnosis_saved">Diagnosis saved</string>
+    <string name="diagnosis_error">The diagnosis could not be saved.</string>
+    <string name="about_summary">Version · Feedback</string>
+    <string name="diagnosis_short">Diagnosis</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%1$d crash</item>
+        <item quantity="other">%1$d crashes</item>
+    </plurals>
+</resources>

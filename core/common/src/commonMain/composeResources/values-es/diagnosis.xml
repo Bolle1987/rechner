@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Guardar diagnóstico</string>
+    <string name="diagnosis_saved">Diagnóstico guardado</string>
+    <string name="diagnosis_error">No se ha podido guardar el diagnóstico.</string>
+    <string name="about_summary">Versión · Comentarios</string>
+    <string name="diagnosis_short">Diagnóstico</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%1$d cierre inesperado</item>
+        <item quantity="many">%1$d cierres inesperados</item>
+        <item quantity="other">%1$d cierres inesperados</item>
+    </plurals>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Material's German PM ("Nachmittags") does not fit the narrow AM/PM switch of the clock dial. -->
+    <string name="m3c_time_picker_pm" tools:ignore="ExtraTranslation">PM</string>
+    <string name="app_name">Rechner</string>
+</resources>

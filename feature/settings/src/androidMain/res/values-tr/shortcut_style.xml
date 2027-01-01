@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">Simge stili</string>
+    <string name="shortcut_style_transparent">Saydam</string>
+    <string name="shortcut_style_graphite">Grafit</string>
+    <string name="shortcut_maximum_hint">En fazla %1$d kısayol seçilebilir.</string>
+    <string name="shortcut_section_symbols">Simgeler</string>
+    <string name="shortcut_section_entries">Öğeler ve sıralama</string>
+</resources>

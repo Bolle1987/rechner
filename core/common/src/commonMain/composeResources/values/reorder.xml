@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="reorder_handle">Move</string>
+    <string name="reorder_up">Move up</string>
+    <string name="reorder_down">Move down</string>
+</resources>

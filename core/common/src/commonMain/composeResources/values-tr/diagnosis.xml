@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Tanılamayı kaydet</string>
+    <string name="diagnosis_saved">Tanılama kaydedildi</string>
+    <string name="diagnosis_error">Tanılama kaydedilemedi.</string>
+    <string name="about_summary">Sürüm · Geri bildirim</string>
+    <string name="diagnosis_short">Tanılama</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%1$d çökme</item>
+        <item quantity="other">%1$d çökme</item>
+    </plurals>
+</resources>

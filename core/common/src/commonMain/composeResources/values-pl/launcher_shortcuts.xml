@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="launcher_shortcuts_title">Skróty</string>
+    <string name="launcher_shortcuts_summary">Na ikonie aplikacji</string>
+    <string name="launcher_shortcuts_pin_hint">Przypnij narzędzie do ekranu głównego niezależnie od skrótów dostępnych na ikonie aplikacji.</string>
+    <string name="launcher_shortcuts_hint">W zależności od urządzenia lub programu uruchamiającego może być widocznych mniej skrótów.</string>
+</resources>

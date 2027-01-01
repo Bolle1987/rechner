@@ -1,0 +1,42 @@
+<!--
+  ~ Unitto is a calculator for Android
+  ~ Copyright (c) 2023-2025 Elshan Agaev
+  ~
+  ~ This program is free software: you can redistribute it and/or modify
+  ~ it under the terms of the GNU General Public License as published by
+  ~ the Free Software Foundation, either version 3 of the License, or
+  ~ (at your option) any later version.
+  ~
+  ~ This program is distributed in the hope that it will be useful,
+  ~ but WITHOUT ANY WARRANTY; without even the implied warranty of
+  ~ MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+  ~ GNU General Public License for more details.
+  ~
+  ~ You should have received a copy of the GNU General Public License
+  ~ along with this program.  If not, see <https://www.gnu.org/licenses/>.
+  -->
+
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <group
+        android:scaleX="0.925"
+        android:scaleY="0.925"
+        android:translateX="9.576"
+        android:translateY="9.576">
+        <path
+            android:fillColor="@color/bolle_icon_accent"
+            android:pathData="M27,21H41A6,6 0,0 1 47,27V41A6,6 0,0 1 41,47H27A6,6 0,0 1 21,41V27A6,6 0,0 1 27,21Z" />
+        <path
+            android:fillColor="#4A4956"
+            android:pathData="M55,21H69A6,6 0,0 1 75,27V41A6,6 0,0 1 69,47H55A6,6 0,0 1 49,41V27A6,6 0,0 1 55,21ZM27,49H41A6,6 0,0 1 47,55V69A6,6 0,0 1 41,75H27A6,6 0,0 1 21,69V55A6,6 0,0 1 27,49ZM55,49H69A6,6 0,0 1 75,55V69A6,6 0,0 1 69,75H55A6,6 0,0 1 49,69V55A6,6 0,0 1 55,49Z" />
+        <path
+            android:fillColor="@color/bolle_icon_background"
+            android:pathData="M32.25,28A1.75,1.75 0,0 1 35.75,28L35.75,32.25L40,32.25A1.75,1.75 0,0 1 40,35.75L35.75,35.75L35.75,40A1.75,1.75 0,0 1 32.25,40L32.25,35.75L28,35.75A1.75,1.75 0,0 1 28,32.25L32.25,32.25Z" />
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M56,32.25L68,32.25A1.75,1.75 0,0 1 68,35.75L56,35.75A1.75,1.75 0,0 1 56,32.25ZM37.263,56.263A1.75,1.75 0,0 1 39.737,58.737L36.475,62L39.737,65.263A1.75,1.75 0,0 1 37.263,67.737L34,64.475L30.737,67.737A1.75,1.75 0,0 1 28.263,65.263L31.525,62L28.263,58.737A1.75,1.75 0,0 1 30.737,56.263L34,59.525ZM56,60.25L68,60.25A1.75,1.75 0,0 1 68,63.75L56,63.75A1.75,1.75 0,0 1 56,60.25ZM59.8,56.5A2.2,2.2 0,1 1 64.2,56.5A2.2,2.2 0,1 1 59.8,56.5ZM59.8,67.5A2.2,2.2 0,1 1 64.2,67.5A2.2,2.2 0,1 1 59.8,67.5Z" />
+    </group>
+</vector>

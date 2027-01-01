@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="backup_wrong_app">Másik alkalmazás biztonsági mentése</string>
+    <string name="backup_wrong_app_message">Ez a biztonsági mentés egy másik alkalmazáshoz tartozik.\n\nMentés: %1$s\nEz az alkalmazás: %2$s\n\nImportálod mégis?</string>
+    <string name="backup_wrong_app_import">Importálás</string>
+    <string name="restore_done">Visszaállítva</string>
+</resources>

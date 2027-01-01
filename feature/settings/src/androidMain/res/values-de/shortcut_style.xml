@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">Symbolstil</string>
+    <string name="shortcut_style_transparent">Transparent</string>
+    <string name="shortcut_style_graphite">Graphit</string>
+    <string name="shortcut_maximum_hint">Maximal %1$d Kurzbefehle auswählbar.</string>
+    <string name="shortcut_section_symbols">Symbole</string>
+    <string name="shortcut_section_entries">Einträge &amp; Reihenfolge</string>
+</resources>

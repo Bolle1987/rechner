@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="diagnosis_save">Сохранить диагностику</string>
+    <string name="diagnosis_saved">Диагностика сохранена</string>
+    <string name="diagnosis_error">Не удалось сохранить диагностику.</string>
+    <string name="about_summary">Версия · Отзыв</string>
+    <string name="diagnosis_short">Диагностика</string>
+    <plurals name="diagnosis_crashes">
+        <item quantity="one">%1$d сбой</item>
+        <item quantity="few">%1$d сбоя</item>
+        <item quantity="many">%1$d сбоев</item>
+        <item quantity="other">%1$d сбоя</item>
+    </plurals>
+</resources>

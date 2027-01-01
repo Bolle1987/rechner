@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="backup_wrong_app">其他应用的备份</string>
+    <string name="backup_wrong_app_message">此备份属于其他应用。\n\n备份：%1$s\n此应用：%2$s\n\n仍要导入吗？</string>
+    <string name="backup_wrong_app_import">导入</string>
+    <string name="restore_done">已恢复</string>
+</resources>

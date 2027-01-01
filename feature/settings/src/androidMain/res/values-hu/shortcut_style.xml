@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="shortcut_style_label">Ikonstílus</string>
+    <string name="shortcut_style_transparent">Átlátszó</string>
+    <string name="shortcut_style_graphite">Grafit</string>
+    <string name="shortcut_maximum_hint">Legfeljebb %1$d parancsikon választható.</string>
+    <string name="shortcut_section_symbols">Ikonok</string>
+    <string name="shortcut_section_entries">Elemek és sorrend</string>
+</resources>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Copyright (c) 2027 Bolle - https://github.com/Bolle1987 -->
+<resources>
+    <string name="launcher_shortcuts_title">Atalhos</string>
+    <string name="launcher_shortcuts_summary">No ícone do app</string>
+    <string name="launcher_shortcuts_pin_hint">Use o alfinete para fixar uma ferramenta na tela inicial independentemente dos atalhos do ícone do app.</string>
+    <string name="launcher_shortcuts_hint">Dependendo do dispositivo ou da tela inicial, menos atalhos podem ser exibidos.</string>
+</resources>
